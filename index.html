@@ -3,53 +3,39 @@
 <title>Walima - Tahir Shahzad</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital@0;1&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#f8eed6;font-family:'Cormorant Garamond',serif;text-align:center;color:#333;overflow-x:hidden}
-section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:25px;box-sizing:border-box}
-#open{position:fixed;inset:0;background:#fbf3df;z-index:20}
-.circle{width:160px;height:160px;border:2px solid #c9a227;outline:1px solid #c9a227;outline-offset:8px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;color:#9a7b1c;margin:25px}
-.urdu{font-family:'Noto Nastaliq Urdu';color:#9a7b1c;line-height:2.2}
-.bis{font-family:Amiri;font-size:38px;color:#9a7b1c}
-.frame{width:100%;max-width:440px;padding:12px;border:1px solid #c9a227;background:#fff8e6}
-.arch{background:#fffdf7;border:2px solid #c9a227;border-radius:220px 220px 8px 8px;padding:55px 20px}
-.red{color:#8b1e3f;font-size:32px}.small{font-style:italic;font-size:19px;color:#555}
-.show{opacity:0;transform:translateY(30px);transition:1.2s}.show.on{opacity:1;transform:none}
-.count{display:flex;gap:10px}.count div{background:white;padding:15px;width:70px;border-radius:12px}.count b{font-size:30px;color:#8b1e3f;display:block}
-.btn{background:#b8860b;color:white;padding:13px 24px;border-radius:8px;text-decoration:none;margin:8px;font-size:19px}
-.top{position:fixed;top:15px;left:15px;right:15px;display:flex;justify-content:space-between;z-index:10}.top button{background:#fffdf7;border:1px solid #c9a227;border-radius:30px;padding:10px 16px}
-.petal{position:fixed;top:-25px;width:15px;height:19px;background:#c2183f;border-radius:80% 0 80% 0;z-index:5;pointer-events:none;animation:fall linear forwards}
+body{margin:0;background:#f8eed6;font-family:'Cormorant Garamond',serif;text-align:center;color:#333}
+#open{position:fixed;inset:0;background:#fbf3df;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.circle{width:140px;height:140px;border:2px solid #c9a227;outline:1px solid #c9a227;outline-offset:8px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;color:#9a7b1c;margin:20px}
+.urdu{font-family:'Noto Nastaliq Urdu';color:#9a7b1c;line-height:2}
+.bis{font-family:Amiri;font-size:30px;color:#9a7b1c;margin:45px 5px 5px}
+.frame{max-width:420px;margin:5px auto;padding:8px;border:1px solid #c9a227;background:#fff8e6}
+.arch{background:#fffdf7;border:2px solid #c9a227;border-radius:200px 200px 8px 8px;padding:35px 15px 20px}
+.red{color:#8b1e3f;font-size:27px}.small{font-style:italic;font-size:16px;color:#555;margin:6px}
+.count{display:flex;gap:7px;justify-content:center;margin:10px}.count div{background:white;padding:8px;width:62px;border-radius:10px}.count b{font-size:24px;color:#8b1e3f;display:block}
+.btn{display:inline-block;background:#b8860b;color:white;padding:10px 18px;border-radius:8px;text-decoration:none;margin:5px}
+.top{position:fixed;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;z-index:10}.top button{background:#fffdf7;border:1px solid #c9a227;border-radius:30px;padding:8px 14px}
+.petal{position:fixed;top:-25px;width:14px;height:18px;background:#c2183f;border-radius:80% 0 80% 0;z-index:5;pointer-events:none;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(420deg)}}
-.ar{font-family:Amiri;font-size:30px;color:#9a7b1c;line-height:2}
+.ar{font-family:Amiri;font-size:24px;color:#9a7b1c;line-height:1.8}
 </style></head><body>
-<section id="open" onclick="start()"><div class="urdu">تقریبِ شادی و ولیمہ</div><h1 style="font-size:42px;font-weight:500;margin:5px">Walima Reception</h1><div class="circle">TS</div><p style="color:#888">Tap to open</p></section>
+<div id="open" onclick="start()"><div class="urdu">تقریبِ شادی و ولیمہ</div><h1 style="font-size:38px;font-weight:500;margin:5px">Walima Reception</h1><div class="circle">TS</div><p style="color:#888">Tap to open</p></div>
 <div class="top"><button onclick="A.paused?A.play():A.pause()">🔊</button><button onclick="urdu()">اردو</button></div>
-<audio id="A" loop src="https://everyayah.com/data/Alafasy_128kbps/030021.mp3"></audio>
-
-<section><div class="bis show">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><p class="small show">In the name of Allah, the Most Gracious, the Most Merciful</p><p>↓</p></section>
-
-<section><div class="frame"><div class="arch">
-<div class="red show" id="t1">Mr. Muhammad Arshad</div><div class="show">&amp; Family</div>
-<p class="small show" id="t2">request the pleasure of your company at the Walima reception of their son</p>
-<div class="red show" id="t3">Tahir Shahzad</div>
-<p class="small show" id="t4">with the daughter of</p>
-<div class="red show" id="t5">Haji Jameel</div>
-</div></div></section>
-
-<section><h2 class="show" id="date" style="font-size:36px;font-weight:500">Sunday, 17 January 2027</h2><div class="show" style="color:#9a7b1c;font-size:24px">7:00 pm</div><br>
-<div class="count show"><div><b id="d">0</b>Days</div><div><b id="h">0</b>Hours</div><div><b id="m">0</b>Minutes</div><div><b id="s">0</b>Seconds</div></div>
-<p class="show">Tap anywhere for rose petals</p></section>
-
-<section><h2 class="show" style="font-size:36px;font-weight:500">The venue</h2><div class="show" style="font-size:28px;color:#9a7b1c">Shaukat Marquee</div><p class="show">More Eminabad, Gujranwala</p>
-<a class="btn show" href="https://maps.app.goo.gl/g8WdJrc2xw71vFrdA">Open in Maps</a>
-<a class="btn show" style="background:white;color:#333;border:1px solid #c9a227" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Walima+Tahir+Shahzad&dates=20270117T140000Z/20270117T170000Z">Add to calendar</a></section>
-
-<section><p class="small show">Your presence and prayers will be an honour for us.</p><div class="ar show">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</div><p class="small show">May Allah bless you both and unite you in goodness.</p></section>
-
+<audio id="A" loop src="https://aliahmadmeerr.github.io/walima/nasheed.mp3"></audio>
+<div class="bis">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+<div class="frame"><div class="arch">
+<div class="red" id="t1">Mr. Muhammad Arshad</div><div>&amp; Family</div>
+<p class="small" id="t2">request the pleasure of your company at the Walima reception of their son</p>
+<div class="red" id="t3">Tahir Shahzad</div><p class="small" id="t4">with the daughter of</p><div class="red" id="t5">Haji Jameel</div>
+</div></div>
+<h2 id="date" style="font-weight:500;margin:10px 5px 0">Sunday, 17 January 2027</h2><div style="color:#9a7b1c;font-size:20px">7:00 pm</div>
+<div class="count"><div><b id="d">0</b>Days</div><div><b id="h">0</b>Hours</div><div><b id="m">0</b>Minutes</div><div><b id="s">0</b>Seconds</div></div>
+<div style="font-size:23px;color:#9a7b1c">Shaukat Marquee</div><p style="margin:3px">More Eminabad, Gujranwala</p>
+<a class="btn" href="https://maps.app.goo.gl/g8WdJrc2xw71vFrdA">Open in Maps</a>
+<div class="ar">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</div>
 <script>
-function start(){document.getElementById('open').style.display='none';A.play();setInterval(petal,350);window.scrollTo(0,0)}
+function start(){document.getElementById('open').style.display='none';A.play();setInterval(petal,350)}
 function petal(){let p=document.createElement('div');p.className='petal';p.style.left=Math.random()*100+'vw';p.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),8500)}
-document.body.onclick=e=>{if(e.target.tagName!='BUTTON'&&e.target.tagName!='A')for(let i=0;i<15;i++)setTimeout(petal,i*60)};
-let io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('on'),i*400)}),{threshold:.4});
-document.querySelectorAll('.show').forEach(x=>io.observe(x));
+document.body.onclick=e=>{if(e.target.tagName!='BUTTON'&&e.target.tagName!='A')for(let i=0;i<12;i++)setTimeout(petal,i*60)};
 function urdu(){t1.textContent='محمد ارشد صاحب و اہل خانہ';t2.textContent='اپنے بیٹے کے ولیمے میں آپ کی شرکت کے متمنی ہیں';t3.textContent='طاہر شہزاد';t4.textContent='بنت';t5.textContent='حاجی جمیل';date.textContent='اتوار، 17 جنوری 2027'}
 setInterval(()=>{let t=new Date('2027-01-17T19:00:00')-new Date();d.textContent=Math.floor(t/864e5);h.textContent=Math.floor(t/36e5)%24;m.textContent=Math.floor(t/6e4)%60;s.textContent=Math.floor(t/1e3)%60},1000)
 </script></body></html>
