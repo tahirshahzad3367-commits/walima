@@ -45,7 +45,7 @@ section{min-height:100vh;display:flex;flex-direction:column;align-items:center;j
 <section><p class="small show">Your presence and prayers will be an honour for us.</p><div class="ar show">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</div><p class="small show">May Allah bless you both and unite you in goodness.</p></section>
 
 <script>
-function start(){open.style.display='none';A.play();setInterval(petal,350);window.scrollTo(0,0)}
+function start(){document.getElementById('open').style.display='none';A.play();setInterval(petal,350);window.scrollTo(0,0)}
 function petal(){let p=document.createElement('div');p.className='petal';p.style.left=Math.random()*100+'vw';p.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),8500)}
 document.body.onclick=e=>{if(e.target.tagName!='BUTTON'&&e.target.tagName!='A')for(let i=0;i<15;i++)setTimeout(petal,i*60)};
 let io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('on'),i*400)}),{threshold:.4});
