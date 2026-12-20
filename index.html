@@ -1,41 +1,4 @@
-<!DOCTYPE html>
-<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Walima - Tahir Shahzad</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital@0;1&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#f8eed6;font-family:'Cormorant Garamond',serif;text-align:center;color:#333}
-#open{position:fixed;inset:0;background:#fbf3df;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.circle{width:140px;height:140px;border:2px solid #c9a227;outline:1px solid #c9a227;outline-offset:8px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;color:#9a7b1c;margin:20px}
-.urdu{font-family:'Noto Nastaliq Urdu';color:#9a7b1c;line-height:2}
-.bis{font-family:Amiri;font-size:30px;color:#9a7b1c;margin:45px 5px 5px}
-.frame{max-width:420px;margin:5px auto;padding:8px;border:1px solid #c9a227;background:#fff8e6}
-.arch{background:#fffdf7;border:2px solid #c9a227;border-radius:200px 200px 8px 8px;padding:35px 15px 20px}
-.red{color:#8b1e3f;font-size:27px}.small{font-style:italic;font-size:16px;color:#555;margin:6px}
-.count{display:flex;gap:7px;justify-content:center;margin:10px}.count div{background:white;padding:8px;width:62px;border-radius:10px}.count b{font-size:24px;color:#8b1e3f;display:block}
-.btn{display:inline-block;background:#b8860b;color:white;padding:10px 18px;border-radius:8px;text-decoration:none;margin:5px}
-.top{position:fixed;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;z-index:10}.top button{background:#fffdf7;border:1px solid #c9a227;border-radius:30px;padding:8px 14px}
-.petal{position:fixed;top:-25px;width:14px;height:18px;background:#c2183f;border-radius:80% 0 80% 0;z-index:5;pointer-events:none;animation:fall linear forwards}
-@keyframes fall{to{transform:translateY(110vh) rotate(420deg)}}
-.ar{font-family:Amiri;font-size:24px;color:#9a7b1c;line-height:1.8}
-</style></head><body>
-<div id="open" onclick="start()"><div class="urdu">تقریبِ شادی و ولیمہ</div><h1 style="font-size:38px;font-weight:500;margin:5px">Walima Reception</h1><div class="circle">TS</div><p style="color:#888">Tap to open</p></div>
-<div class="top"><button onclick="A.paused?A.play():A.pause()">🔊</button><button onclick="urdu()">اردو</button></div>
-<audio id="A" loop src="https://aliahmadmeerr.github.io/walima/nasheed.mp3"></audio>
-<div class="bis">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-<div class="frame"><div class="arch">
-<div class="red" id="t1">Mr. Muhammad Arshad</div><div>&amp; Family</div>
-<p class="small" id="t2">request the pleasure of your company at the Walima reception of their son</p>
-<div class="red" id="t3">Tahir Shahzad</div><p class="small" id="t4">with the daughter of</p><div class="red" id="t5">Haji Jameel</div>
-</div></div>
-<h2 id="date" style="font-weight:500;margin:10px 5px 0">Sunday, 17 January 2027</h2><div style="color:#9a7b1c;font-size:20px">7:00 pm</div>
-<div class="count"><div><b id="d">0</b>Days</div><div><b id="h">0</b>Hours</div><div><b id="m">0</b>Minutes</div><div><b id="s">0</b>Seconds</div></div>
-<div style="font-size:23px;color:#9a7b1c">Shaukat Marquee</div><p style="margin:3px">More Eminabad, Gujranwala</p>
-<a class="btn" href="https://maps.app.goo.gl/g8WdJrc2xw71vFrdA">Open in Maps</a>
-<div class="ar">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</div>
-<script>
-function start(){document.getElementById('open').style.display='none';A.play();setInterval(petal,350)}
-function petal(){let p=document.createElement('div');p.className='petal';p.style.left=Math.random()*100+'vw';p.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),8500)}
-document.body.onclick=e=>{if(e.target.tagName!='BUTTON'&&e.target.tagName!='A')for(let i=0;i<12;i++)setTimeout(petal,i*60)};
-function urdu(){t1.textContent='محمد ارشد صاحب و اہل خانہ';t2.textContent='اپنے بیٹے کے ولیمے میں آپ کی شرکت کے متمنی ہیں';t3.textContent='طاہر شہزاد';t4.textContent='بنت';t5.textContent='حاجی جمیل';date.textContent='اتوار، 17 جنوری 2027'}
-setInterval(()=>{let t=new Date('2027-01-17T19:00:00')-new Date();d.textContent=Math.floor(t/864e5);h.textContent=Math.floor(t/36e5)%24;m.textContent=Math.floor(t/6e4)%60;s.textContent=Math.floor(t/1e3)%60},1000)
-</script></body></html>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Barat & Walima - Tahir Shahzad</title><link href="https://fonts.googleapis.com/css2?family=Amiri&family=Great+Vibes&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet"><style>body{margin:0;font-family:Georgia,serif;text-align:center}.page{min-height:100vh;padding:28px 18px;box-sizing:border-box}.barat{background:#123524;color:#f3d98b}.walima{background:#f8eed6;color:#7a1f2b;display:none}.frame{max-width:420px;margin:auto;border:2px solid #c9a227;border-radius:180px 180px 20px 20px;padding:38px 22px;background:rgba(255,255,255,.06)}.walima .frame{background:#fffdf7}.urdu{font-family:'Noto Nastaliq Urdu',serif;font-size:22px;line-height:2}.name{font-family:'Great Vibes',cursive;font-size:46px;line-height:1.2;margin:14px 0}.small{letter-spacing:3px;font-size:13px}.date{font-size:24px;margin:16px 0}button{background:#c9a227;color:#123524;border:0;padding:13px 28px;border-radius:30px;font-size:17px;font-weight:bold;margin-top:22px}</style></head><body>
+<div class="page barat" id="p1"><div class="frame"><div class="urdu">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div><p class="small">BARAT CEREMONY</p><div class="name">Muhammad<br>Tahir Shahzad</div><p>S/o Muhammad Rafiq</p><p>with</p><div class="name">Bride Name</div><div class="date">Saturday, 16 January 2027</div><p>In Sha Allah</p><button onclick="document.getElementById('p1').style.display='none';document.getElementById('p2').style.display='block';window.scrollTo(0,0)">Walima Card Dekhen ↓</button></div></div>
+<div class="page walima" id="p2"><div class="frame"><div class="urdu">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div><p class="small">WALIMA CEREMONY</p><p>Mr &amp; Mrs</p><div class="name">Tahir Shahzad</div><p>Request the honour of your presence</p><div class="date">Sunday, 17 January 2027</div><p>In Sha Allah</p><button onclick="document.getElementById('p2').style.display='none';document.getElementById('p1').style.display='block';window.scrollTo(0,0)">← Barat Card</button></div></div>
+</body></html>
