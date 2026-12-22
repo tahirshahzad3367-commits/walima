@@ -7,69 +7,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Poppins,sans-serif;background:#2b0505;color:#fff;text-align:center}
-#envelope{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(circle,#7a1010,#2b0505);cursor:pointer;padding:20px}
+body{font-family:Poppins,sans-serif;background:#2b0505;color:#fff;text-align:center;overflow-x:hidden}
+#open{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(circle,#7a1010,#2b0505);cursor:pointer;padding:20px}
 .seal{width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,#d4af37,#8a6d1d);display:flex;align-items:center;justify-content:center;font-family:'Great Vibes',cursive;font-size:34px;color:#2b0505;border:4px solid #f3d27a;box-shadow:0 0 30px #d4af37}
 h1{font-family:'Great Vibes',cursive;font-size:52px;color:#f3d27a;font-weight:normal}
 .tap{margin-top:18px;letter-spacing:3px;font-size:13px}
 .page{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:40px 22px;background:linear-gradient(#4a0808,#7a1010,#4a0808);border-bottom:3px solid #d4af37}
 .small{letter-spacing:4px;font-size:13px;color:#f3d27a}
 .names{font-family:'Great Vibes',cursive;font-size:58px;color:#fff;line-height:1.2;margin:14px 0}
-.event{font-size:34px;letter-spacing:6px;color:#f3d27a;margin:18px 0}
-.date{font-size:20px;margin:6px 0}
-.venue{font-size:16px;line-height:1.7;opacity:.92;max-width:340px}
-.btn{display:inline-block;margin-top:24px;padding:13px 34px;border-radius:30px;background:#d4af37;color:#2b0505;text-decoration:none;font-weight:600}
-.flower{font-size:34px}
-#card{display:none}
-</style>
-</head>
-<body>
-
-<audio id="tilawat" loop>
-<source src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/1.mp3" type="audio/mpeg">
-</audio>
-
-<div id="envelope" onclick="openCard()">
-<div class="flower">🌹 🌹 🌹</div>
-<h1>Wedding Invitation</h1>
-<p style="margin:14px 0 26px">Tahir Shahzad &amp; Nimra</p>
-<div class="seal">T &amp; N</div>
-<p class="tap">TAP TO OPEN</p>
-</div>
-
-<div id="card">
-<section class="page">
-<div class="flower">🌹 ✨ 🌹</div>
-<p class="small">BISMILLAH IR-RAHMAN IR-RAHEEM</p>
-<div class="names">Tahir Shahzad<br>&amp;<br>Nimra</div>
-<p>Request the honour of your presence at their</p>
-<div class="event">BARAT</div>
-<p class="date">Saturday, 16 January 2027</p>
-<p class="date">At 6:00 PM</p>
-<p class="venue">Imperial Palace, Sialkot Road, Ferozwala Pull, Near Goray Bakers, Gujranwala</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Imperial+Palace+Sialkot+Road+Gujranwala" target="_blank">📍 View Location</a>
-</section>
-
-<section class="page">
-<div class="flower">🌹 ✨ 🌹</div>
-<p class="small">YOU ARE ALSO INVITED TO THE</p>
-<div class="names">Tahir Shahzad<br>&amp;<br>Nimra</div>
-<div class="event">WALIMA</div>
-<p class="date">Sunday, 17 January 2027</p>
-<p class="date">At 6:00 PM</p>
-<p class="venue">Shukat Marquee, Aduray More, Eminabad, Gujranwala</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Shukat+Marquee+Eminabad+Gujranwala" target="_blank">📍 View Location</a>
-<p style="margin-top:34px;font-family:'Great Vibes',cursive;font-size:34px;color:#f3d27a">Thank You</p>
-</section>
-</div>
-
-<script>
-function openCard(){
-document.getElementById('envelope').style.display='none';
-document.getElementById('card').style.display='block';
-document.getElementById('tilawat').play();
-window.scrollTo(0,0);
-}
-</script>
-</body>
-</html>
+.event{font-size:34px;letter-spacing:6px;color:#f3d27a
