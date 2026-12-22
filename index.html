@@ -83,5 +83,49 @@ h1{font-size:44px;font-weight:400;margin:8px 0 30px}
 <p class="date reveal">Sunday, 17 January 2027</p>
 <p class="time reveal">6:00 pm</p>
 </div>
+<div class="venue reveal">
+<h2>The venue</h2>
+<p class="hall">Shukat Marquee</p>
+<p class="addr">Aduray More, Eminabad,<br>Gujranwala</p>
+<a class="btn" target="_blank" href="https://maps.app.goo.gl/wVWT6dMxSsYE7mSVA">Open in Maps</a>
+</div>
 
-<div
+<p class="reveal" style="font-style:italic;font-size:21px">Your presence and prayers will be an honour for us.</p>
+<p class="dua reveal">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+<p class="reveal" style="font-style:italic;font-size:19px;color:#555">May Allah bless you both, shower His blessings upon you, and unite you in goodness.</p>
+</div>
+
+<script>
+var A=new Audio('ala.mp4');
+A.loop=true;
+function petal(){
+var p=document.createElement('div');
+p.className='petal';
+p.style.left=Math.random()*100+'vw';
+p.style.opacity=.55+Math.random()*.45;
+p.style.animationDuration=(4+Math.random()*4)+'s';
+document.body.appendChild(p);
+setTimeout(function(){p.remove()},8500);
+}
+function start(){document.getElementById('open').style.display='none';document.getElementById('card').style.display='block';document.getElementById('sound').style.display='block';A.play();setInterval(petal,300);window.scrollTo(0,0);watch()}
+function toggleSound(){if(A.paused){A.play();document.getElementById('sound').innerHTML='🔊'}else{A.pause();document.getElementById('sound').innerHTML='🔇'}}
+function watch(){
+var items=document.querySelectorAll('.reveal');
+var io=new IntersectionObserver(function(es){
+es.forEach(function(e,i){
+if(e.isIntersecting){setTimeout(function(){e.target.classList.add('show')},i*180);io.unobserve(e.target)}
+});
+},{threshold:.18});
+items.forEach(function(el){io.observe(el)});
+}
+var target=new Date('2027-01-16T18:00:00');
+setInterval(function(){
+var x=target-new Date(); if(x<0)x=0;
+document.getElementById('d').innerHTML=String(Math.floor(x/86400000)).padStart(2,'0');
+document.getElementById('h').innerHTML=String(Math.floor(x/3600000)%24).padStart(2,'0');
+document.getElementById('m').innerHTML=String(Math.floor(x/60000)%60).padStart(2,'0');
+document.getElementById('s').innerHTML=String(Math.floor(x/1000)%60).padStart(2,'0');
+},1000);
+</script>
+</body>
+</html>
