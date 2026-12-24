@@ -1,75 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A &amp; F</title>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tahir & Nimra</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Georgia,serif;background:#fff8f0;color:#5b4636;text-align:center;overflow-x:hidden}
-#open{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;cursor:pointer;padding:20px}
-#open h1{font-size:64px;margin:10px;color:#b08d57}
-#open p{font-size:20px;letter-spacing:3px}
-#card{display:none;padding:50px 22px;max-width:650px;margin:auto}
-h2{color:#b08d57;letter-spacing:2px}
-.names{font-size:52px;color:#8a6d3b;margin:15px 0}
-.date{font-size:24px}
-.count{display:flex;justify-content:center;gap:12px;margin:30px 0}
-.count div{background:#fff;border:1px solid #e5d3b3;border-radius:14px;padding:14px;width:70px}
-.count b{font-size:28px;display:block;color:#b08d57}
-.btn{display:inline-block;background:#b08d57;color:#fff;text-decoration:none;padding:13px 26px;border-radius:30px;margin-top:15px}
-.hall{font-size:30px;margin:8px}
-.addr{font-size:20px;line-height:1.6}
-.dua{font-size:26px;line-height:2;color:#8a6d3b}
-.reveal{opacity:0;transform:translateY(25px);transition:1s}
-.reveal.show{opacity:1;transform:none}
-.petal{position:fixed;top:-20px;width:14px;height:14px;background:#f4c2c2;border-radius:80% 0 80% 0;z-index:5;pointer-events:none;animation:fall linear forwards}
+body{margin:0;font-family:Georgia,serif;background:#fdf6e3;color:#5b2333;text-align:center;overflow-x:hidden}
+#cover{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;cursor:pointer}
+.circle{width:150px;height:150px;border:2px solid #c9a227;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;color:#c9a227}
+#main{display:none;padding:30px 18px 60px}
+.card{max-width:520px;margin:auto;background:#fffdf7;border:2px solid #c9a227;border-radius:120px 120px 12px 12px;padding:45px 22px}
+h1{font-size:34px;margin:10px 0} .gold{color:#b8860b}
+.count{display:flex;gap:8px;justify-content:center;margin:20px 0}
+.count div{background:white;border:1px solid #e5d5a0;border-radius:10px;padding:12px;width:62px}
+.count b{font-size:24px;display:block}
+a.btn{display:inline-block;background:#c9a227;color:white;text-decoration:none;padding:13px 24px;border-radius:8px;margin-top:15px}
+.petal{position:fixed;top:-20px;width:14px;height:18px;background:#c2183f;border-radius:80% 0 80% 0;opacity:.8;animation:fall linear infinite;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-#sound{display:none;position:fixed;right:18px;bottom:18px;z-index:10;border:0;background:#b08d57;color:#fff;width:50px;height:50px;border-radius:50%;font-size:22px}
-</style>
-</head>
-<body>
-<div id="open" onclick="start()">
-<p>YOU ARE INVITED</p>
-<h1>A &amp; F</h1>
+</style></head><body>
+
+<div id="cover" onclick="openCard()">
+<p class="gold">تقریب شادی</p>
+<h1>Wedding Invitation</h1>
+<div class="circle">T & N</div>
 <p>Tap to open</p>
 </div>
 
-<div id="card">
-<p class="reveal">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-<h2 class="reveal">Wedding Invitation</h2>
-<div class="names reveal">A &amp; F</div>
-<p class="date reveal">Saturday, 16 January 2027<br>6:00 PM</p>
+<div id="main">
+<p class="gold" style="font-size:26px">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<div class="card">
+<p>Mr. Muhammad Arshad<br>& Family</p>
+<p><i>request the pleasure of your company at the wedding of their son</i></p>
+<h1>Tahir Shahzad</h1>
+<p><i>with the daughter of</i></p>
+<h1>Nimra Jameel</h1>
+<p>Daughter of Mr. Muhammad Jameel</p>
+</div>
 
-<div class="count reveal">
+<h2>Saturday, 16 January 2027</h2>
+<p>Sehra Bandi: 5:00 PM<br>Rawangi: 6:00 PM</p>
+
+<div class="count">
 <div><b id="d">00</b>Days</div>
 <div><b id="h">00</b>Hours</div>
 <div><b id="m">00</b>Minutes</div>
 <div><b id="s">00</b>Seconds</div>
 </div>
 
-<div class="reveal">
 <h2>The Venue</h2>
-<p class="hall">Shukat Marquee</p>
-<p class="addr">Aduray More, Eminabad,<br>Gujranwala</p>
-<a class="btn" target="_blank" href="https://maps.app.goo.gl/wVWT6dMxSsYE7mSVA">Open in Maps</a>
-</div>
+<a class="btn" href="https://maps.app.goo.gl/JNcEFDWhPRPFCm5d9" target="_blank">Open in Maps</a>
 
-<p class="reveal" style="font-style:italic;font-size:21px;margin-top:45px">Your presence and prayers will be an honour for us.</p>
-<p class="dua reveal">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
-<p class="reveal" style="font-style:italic;font-size:19px;color:#555">May Allah bless you both, shower His blessings upon you, and unite you in goodness.</p>
+<p style="margin-top:35px"><i>Your presence and prayers will be an honour for us.</i></p>
+<p class="gold" style="font-size:22px">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
 </div>
-
-<button id="sound" onclick="toggleSound()">🔊</button>
 
 <script>
-var A=new Audio('ala.mp4');A.loop=true;
-function petal(){var p=document.createElement('div');p.className='petal';p.style.left=Math.random()*100+'vw';p.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(p);setTimeout(function(){p.remove()},8500)}
-function start(){document.getElementById('open').style.display='none';document.getElementById('card').style.display='block';document.getElementById('sound').style.display='block';A.play().catch(function(){});setInterval(petal,300);window.scrollTo(0,0);watch()}
-function toggleSound(){if(A.paused){A.play().catch(function(){});document.getElementById('sound').innerHTML='🔊'}else{A.pause();document.getElementById('sound').innerHTML='🔇'}}
-function watch(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}})},{threshold:.15});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)})}
-var target=new Date('2027-01-16T18:00:00');
-setInterval(function(){var x=Math.max(0,target-new Date());document.getElementById('d').innerHTML=String(Math.floor(x/86400000)).padStart(2,'0');document.getElementById('h').innerHTML=String(Math.floor(x/3600000)%24).padStart(2,'0');document.getElementById('m').innerHTML=String(Math.floor(x/60000)%60).padStart(2,'0');document.getElementById('s').innerHTML=String(Math.floor(x/1000)%60).padStart(2,'0')},1000);
-</script>
-</body>
-</html>
+function openCard(){
+document.getElementById('cover').style.display='none';
+document.getElementById('main').style.display='block';
+for(let i=0;i<45;i++){let p=document.createElement('div');p.className='petal';
+p.style.left=Math.random()*100+'vw';p.style.animationDuration=(5+Math.random()*6)+'s';
+p.style.animationDelay=Math.random()*5+'s';document.body.appendChild(p);}
+}
+let target=new Date('2027-01-16T17:00:00');
+setInterval(()=>{let diff=target-new Date();if(diff<0)diff=0;
+d.textContent=Math.floor(diff/86400000);
+h.textContent=Math.floor(diff/3600000)%24;
+m.textContent=Math.floor(diff/60000)%60;
+s.textContent=Math.floor(diff/1000)%60;},1000);
+</script></body></html>
